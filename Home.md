@@ -1,1 +1,1 @@
-Welcome to the Hatcher-2.8 wiki!
+Welcome to the Hatcher wiki!
