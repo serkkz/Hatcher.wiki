@@ -1,5 +1,3 @@
-# Installation
-
 1. Loading the plugin as a Zip.
 2. Opening the settings window `Edit -> Preferences... -> Add-ons`
 3. Press the button `Install...`
