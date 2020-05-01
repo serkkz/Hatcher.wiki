@@ -27,3 +27,7 @@ If you want to export the model for distribution, select this option, this will 
 `View model`
 
 If you want to view the model in Panda, select this checkbox.
+
+`Export model`
+
+Click this button to export.
