@@ -1,3 +1,4 @@
+
 ### Directory folder bin
 Specify the bin Panda3D folder directory if you want to use additional utilities.
 ### Directory project
