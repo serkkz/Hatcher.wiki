@@ -1,4 +1,4 @@
-# Этот раздел редактируется.
+## This section is being edited..
 
 [Quote doc Panda3D](https://docs.panda3d.org/1.10/python/programming/collision-detection/index)
 
