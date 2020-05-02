@@ -7,3 +7,5 @@
 [**Collide**](https://github.com/serkkz/Hatcher/wiki/Collide)
 
 [**Vertex**](https://github.com/serkkz/Hatcher/wiki/Vertex)
+
+[**Includes egg**](https://github.com/serkkz/Hatcher/wiki/Includes-egg)
