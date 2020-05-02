@@ -8,4 +8,6 @@ I suggest that you forget about the second way forever. The second method actual
 
 > Like a plane and a capsule, a CollisionPolygon is only a good choice as an “into” object. It doesn’t support collision tests as a “from” object.
 
+It follows that this can't be the second way, so you won't be able to detect an object colliding with anything. In essence, this trick consists of displaying materials and textures on the CollisionPolygon collision object.
+
 ![Collision](https://github.com/serkkz/res/blob/master/collision.png)
