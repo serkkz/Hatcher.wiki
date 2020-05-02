@@ -2,4 +2,4 @@
 
 > There are two ways to go about collision detection. One is to create special collision geometry, such as spheres and polygons, to determine collisions. The other is to allow collisions against all geometry. While the first is somewhat more complex and takes more effort to implement, it is much faster to execute and is a better long-term solution. For quick-and-dirty applications, though, collision with geometry can be a fine solution.
 
-https://github.com/serkkz/res/blob/master/collision.png
+![Collision](https://github.com/serkkz/res/blob/master/collision.png)
