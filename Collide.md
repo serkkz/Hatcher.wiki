@@ -16,6 +16,6 @@ Keep in mind that the visualization geometry and the collision are not related i
 
 ![Collision](https://github.com/serkkz/res/blob/master/collision.png)
 
-To detect a collision with a model, you need to combine them under one node. But in reality, calculations of collisions under the engine hood will occur at the level of the collision system, while the geometry is displayed on the screen only for visualization and no more.
+To detect a collision with a model, you need to combine them under one node. But in reality, calculations of collisions under the engine hood will occur at the level of the collision geometry, while the geometry is displayed on the screen only for visualization and no more.
 
 ![Collision](https://github.com/serkkz/res/blob/master/collision1.png)
