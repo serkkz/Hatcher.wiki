@@ -1,4 +1,4 @@
-[### Wiki](https://github.com/serkkz/Hatcher/wiki)
+[**Wiki**](https://github.com/serkkz/Hatcher/wiki)
 
 [**Installation**](https://github.com/serkkz/Hatcher/wiki/Installation)
 
