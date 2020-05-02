@@ -8,7 +8,7 @@ I suggest that you forget about the second way forever. The second ways actually
 
 > Like a plane and a capsule, a CollisionPolygon is only a good choice as an “into” object. It doesn’t support collision tests as a “from” object.
 
-It follows that this can't be the second way, so you won't be able to detect an object colliding with anything. In essence, this trick consists of displaying materials and textures on the CollisionPolygon collision object.
+It follows that this can't be the second way, so you won't be able to detect an object colliding with anything. In essence, this trick consists of creating a copy of the Collision Polygon from the mesh data.
 
 Keep in mind that the visualization geometry and the collision are not related in any way. They can be nodes of the same object. Remember this scheme, according to which you must work separately on the geometry of the model and also separately take care of the collision shape for this model.
 
