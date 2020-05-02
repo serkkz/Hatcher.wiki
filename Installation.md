@@ -1,4 +1,4 @@
-1. Loading the plugin as a Zip.
+1. Loading the plugin as a [Zip](https://github.com/serkkz/Hatcher/archive/master.zip).
 2. Opening the settings window `Edit -> Preferences... -> Add-ons`
 3. Press the button `Install...`
 4. And select the previously downloaded zip file
