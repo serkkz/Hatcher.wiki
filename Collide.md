@@ -9,7 +9,3 @@ In fact, I suggest that you forget about the second method forever. The second m
 > Like a plane and a capsule, a CollisionPolygon is only a good choice as an “into” object. It doesn’t support collision tests as a “from” object.
 
 ![Collision](https://github.com/serkkz/res/blob/master/collision.png)
-
-[quote="J"]
-For some reason everything floats up. Can you help?
-[/quote]
