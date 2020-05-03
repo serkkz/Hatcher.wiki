@@ -1,6 +1,6 @@
 ## This section is being edited.
 
-I would like to clarify the following statement. Because this introduces some confusion in the understanding of the collision.
+I would like to clarify the following statement. Because this introduces some confusion to the understanding about the collision system in Panda3D.
 
 [Quote doc Panda3D](https://docs.panda3d.org/1.10/python/programming/collision-detection/index#collision-detection)
 
