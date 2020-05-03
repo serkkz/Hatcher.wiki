@@ -16,7 +16,7 @@ I suggest that you forget about the second way forever. The second method actual
 
 It follows that this can't be the second way, so you won't be able to detect an object colliding with anything. If you need to put something like a decal on a dynamic model, this is a good choice. However, this should be disabled when not necessary, this will offload the processor.
 
-### Collisions in games.
+### General information about the collision.
 
 Keep in mind that the visualization geometry and the collision are not related in any way. They can be nodes of the same object. Remember this scheme, according to which you must work separately on the geometry of the model and also separately take care of the collision shape for this model.
 
