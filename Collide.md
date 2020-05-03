@@ -14,7 +14,7 @@ I suggest that you forget about the second way forever. The second method actual
 
 > Like a plane and a capsule, a CollisionPolygon is only a good choice as an “into” object. It doesn’t support collision tests as a “from” object.
 
-It follows that this can't be the second way, so you won't be able to detect how the object collided with anything. This may be useful for applying decals, but not for collisions.
+It follows that this can't be the second way, so you won't be able to detect an object colliding with anything. If you need to put something like a decal on a dynamic model, this is a good choice. However, this should be disabled when not necessary, this will offload the processor.
 
 ### Collisions in games.
 
