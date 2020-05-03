@@ -10,8 +10,6 @@ I would like to clarify the following statement. Because this introduces some co
 
 The second method actually refers to the CollisionPolygon, which can take any shape in real time including geometry with animation. In essence, this trick consists of creating a CollisionPolygon on the fly from the grid data.
 
-[Quote doc Panda3D](https://docs.panda3d.org/1.10/python/programming/collision-detection/collision-solids#collisionpolygon)
-
 ### General information about the collision.
 
 Keep in mind that the visualization geometry and the collision are not related in any way. They can be nodes of the same object. Remember this scheme, according to which you must work separately on the geometry of the model and also separately take care of the collision shape for this model.
