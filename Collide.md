@@ -14,6 +14,8 @@ I suggest that you forget about the second way forever. The second method actual
 
 It follows that this can't be the second way, so you won't be able to detect how the object collided with anything. This may be useful for applying decals, but not for collisions.
 
+### Collisions in games.
+
 Keep in mind that the visualization geometry and the collision are not related in any way. They can be nodes of the same object. Remember this scheme, according to which you must work separately on the geometry of the model and also separately take care of the collision shape for this model.
 
 ![Collision](https://github.com/serkkz/res/blob/master/collision.png)
