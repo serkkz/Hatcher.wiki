@@ -10,7 +10,7 @@ I suggest that you forget about the second way forever. The second method actual
 
 [Quote doc Panda3D](https://docs.panda3d.org/1.10/python/programming/collision-detection/collision-solids#collisionpolygon)
 
-> Like a plane and a capsule, a CollisionPolygon is only a good choice as an “into” object. It doesn’t support collision tests as a “from” object.
+> Like a plane and a capsule, a CollisionPolygon is only a good choice as an “into” object. It doesn’t support collision tests as a “from” object. This may be useful for applying decals, but not for collisions.
 
 It follows that this can't be the second way, so you won't be able to detect how the object collided with anything.
 
