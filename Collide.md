@@ -15,7 +15,6 @@ It follows that this can't be the second way, so you won't be able to detect how
 Keep in mind that the visualization geometry and the collision are not related in any way. They can be nodes of the same object. Remember this scheme, according to which you must work separately on the geometry of the model and also separately take care of the collision shape for this model.
 
 ![Collision](https://github.com/serkkz/res/blob/master/collision.png)
-
 ![Collision](https://github.com/serkkz/res/blob/master/collision1.png)
 
 To detect a collision with a model, you must combine them under a single node. In fact, calculations of collisions under the engine hood will occur at the level of the collision geometry, whereas the model geometry is displayed on the screen only for clarity and no more.
