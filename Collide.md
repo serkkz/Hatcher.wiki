@@ -17,4 +17,4 @@ Keep in mind that the visualization geometry and the collision are not related i
 ![Collision](https://github.com/serkkz/res/blob/master/collision.png)
 ![Collision](https://github.com/serkkz/res/blob/master/collision1.png)
 
-To detect a collision with a model, you must combine them under a single node. In fact, calculations of collisions under the engine hood will occur at the level of the collision geometry, whereas the model geometry is displayed on the screen only for clarity and no more.
+To detect a collision between a brick and a Panda model, you must attach a collision geometry for each . All calculations of collisions under the engine hood will occur at the level of the collision geometry, while the model geometry is displayed on the screen only for clarity and no more.
