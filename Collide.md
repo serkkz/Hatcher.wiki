@@ -28,4 +28,4 @@ To detect a collision between a brick and a Panda model, you must attach a colli
 
 ### Exporting a collision.
 
-Panda supports loading geometry of the collision of the EGG files.
+Panda supports loading collision geometry from EGG files.
