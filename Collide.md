@@ -12,10 +12,6 @@ The second method actually refers to the CollisionPolygon, which can take any sh
 
 [Quote doc Panda3D](https://docs.panda3d.org/1.10/python/programming/collision-detection/collision-solids#collisionpolygon)
 
-> Like a plane and a capsule, a CollisionPolygon is only a good choice as an “into” object. It doesn’t support collision tests as a “from” object.
-
-It follows that this can't be the second way, so you won't be able to detect an object colliding with anything. If you need to put something like a decal on a dynamic model, this is a good choice. However, this should be disabled when not necessary, this will offload the processor.
-
 ### General information about the collision.
 
 Keep in mind that the visualization geometry and the collision are not related in any way. They can be nodes of the same object. Remember this scheme, according to which you must work separately on the geometry of the model and also separately take care of the collision shape for this model.
